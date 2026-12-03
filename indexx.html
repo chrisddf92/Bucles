@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucles</title>
+</head>
+<body>
+    
+    <h1>Ejercicio de Bucles</h1><br>
+
+
+    <h1>Bucle For</h1>
+    <div id="resultado"></div><br>
+    <h1>Bucle For En negativo</h1>
+    <div id="resultado-"></div><br>
+    <h1>Bucle While</h1>
+    <div id="resultado-while"></div><br>
+    <h1>Bucle Do While</h1>
+    <div id="resultado-dowhile"></div><br>
+    <h1>Tabla de multiplicar del 9</h1>
+    <div id="tabla-multiplicar"></div>
+
+
+<script>
+    // Bucle For
+    let numero = "";
+
+    for (let i = 0; i <= 10; i++) {
+        numero += i + ", ";
+    }
+
+    document.getElementById("resultado-").innerHTML = numero
+
+        // Bucle For
+    let numeros = "";
+
+    for (let i = 5; i >= -10; i--) {
+        numeros += i + ",   ";
+    }
+
+    document.getElementById("resultado").innerHTML = numeros
+
+    // Bucle While
+    let numerosWhile = "";
+    let j = 0;
+
+    while (j <= 15) {
+        numerosWhile += j +", ";
+        j++;
+    }
+
+    document.getElementById("resultado-while").innerHTML = numerosWhile;
+
+    // Bucle Do While
+    let numerosDoWhile = "";
+    let k = 0;
+
+    do {
+        numerosDoWhile += k + ", ";
+        k++;
+    } while (k <= 20);
+
+    document.getElementById("resultado-dowhile").innerHTML = numerosDoWhile;
+
+    // Tabla de multiplicar del 9
+    let tablaMultiplicar = "";
+
+    for (let multiplicador = 1; multiplicador <= 9; multiplicador++) {
+        tablaMultiplicar += `<p>9x${multiplicador}=${9 * multiplicador}</p>`;
+    }
+
+    document.getElementById("tabla-multiplicar").innerHTML = tablaMultiplicar;
+
+</script>
+<footer>
+    <p>Creado por: <a href="https://github.com/ChristianDuran">Christian Duran®</a></p>
+</footer>
+</body>
+</html>
